@@ -7,4 +7,5 @@
 * Having the Desktop positioning system 
 
 * Having E.A.S installed on your system
+
 Remember to check E.A.S MD5 check sum
